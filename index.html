@@ -64,7 +64,7 @@ small{font-size:.875rem;color:var(--fg-dim)}
 .tags{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:18px}
 .hero h1{font-size:clamp(2.1rem,5.6vw,3.9rem);font-weight:900;line-height:1.16;margin:0 0 20px;text-wrap:balance;letter-spacing:-.01em}
 .mega{display:flex;align-items:baseline;flex-wrap:wrap;gap:0 6px;font-family:var(--f-display);font-weight:900;line-height:.86;color:var(--fg)}
-.mega .n{font-size:clamp(5.5rem,17vw,11rem);letter-spacing:-.01em}
+.mega .n{font-size:clamp(5rem,15vw,9.5rem);letter-spacing:-.01em}
 .mega .u{font-family:var(--f-body);font-size:clamp(1.5rem,3.4vw,2.2rem);font-weight:800;margin-right:18px;color:var(--fg-dim)}
 .mega-cap{border-top:3px solid var(--accent);padding-top:12px;margin:14px 0 26px;max-width:34rem;color:var(--fg-dim);font-size:1rem}
 .mega-cap b{color:var(--fg)}
@@ -147,6 +147,8 @@ table.board th:last-child,table.board td:last-child{padding-right:20px}
 .row.top3 .pos{color:var(--fg)}
 .row.top3 .bar::after{background:var(--primary-hi)}
 
+.champ{display:inline-block;margin-left:8px;font-size:.78rem;font-weight:800;line-height:1.6;padding:2px 10px;border-radius:999px;background:var(--primary);color:var(--on-primary);white-space:nowrap;vertical-align:1px}
+.evt+.evt{margin-top:8px !important}
 /* wins chart */
 .split{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.8fr);gap:28px 36px;align-items:start;margin-bottom:36px}
 .wins{list-style:none;margin:0;padding:0;display:grid;gap:14px}
@@ -270,6 +272,7 @@ html{background:#15151E}body{margin:0}[hidden]{display:none!important}img{max-wi
  <symbol id="i-red" viewBox="0 0 24 24"><path d="M5 3v18" stroke="#B7BACB" stroke-width="2" stroke-linecap="round" fill="none"/><path d="M6 4c3-1.6 5 1.6 8 0s4 .6 5 0v9c-1 .6-2-.6-5 0s-5-1.6-8 0z" fill="#E00800"/></symbol>
  <symbol id="i-chq" viewBox="0 0 24 24"><path d="M4 3v18" stroke="#B7BACB" stroke-width="2" stroke-linecap="round" fill="none"/><rect x="6" y="4" width="14" height="10" fill="#F1F2F6"/><g fill="#15151E"><rect x="6" y="4" width="3.5" height="3.33"/><rect x="13" y="4" width="3.5" height="3.33"/><rect x="9.5" y="7.33" width="3.5" height="3.33"/><rect x="16.5" y="7.33" width="3.5" height="3.33"/><rect x="6" y="10.67" width="3.5" height="3.33"/><rect x="13" y="10.67" width="3.5" height="3.33"/></g></symbol>
  <symbol id="i-fl" viewBox="0 0 24 24"><rect x="10" y="1.5" width="4" height="3" rx="1" fill="#A66BFF"/><circle cx="12" cy="14" r="8.5" fill="#A66BFF"/><path d="M12 14V8.5M12 14l4 2.2" stroke="#15151E" stroke-width="2" stroke-linecap="round" fill="none"/></symbol>
+ <symbol id="i-vsc" viewBox="0 0 24 24"><rect x="1" y="5" width="22" height="14" rx="3.5" fill="#FFD21F"/><text x="12" y="15.3" text-anchor="middle" font-family="Big Shoulders Display, sans-serif" font-weight="900" font-size="8.5" fill="#000">VSC</text></symbol>
  <symbol id="i-sc" viewBox="0 0 24 24"><rect x="1.5" y="5" width="21" height="14" rx="3.5" fill="#FFD21F"/><text x="12" y="15.6" text-anchor="middle" font-family="Big Shoulders Display, sans-serif" font-weight="900" font-size="10" fill="#000">SC</text></symbol>
 </svg>
 
@@ -278,7 +281,7 @@ html{background:#15151E}body{margin:0}[hidden]{display:none!important}img{max-wi
 <header class="mast">
   <div class="in">
     <a class="brand" href="#news" aria-label="F1NEWS 에프원뉴스 홈"><span class="wm">F1<span>NEWS</span></span><span class="kr">에프원뉴스</span></a>
-    <p class="stamp" style="margin:0"><span><b>2026.11.02 월</b> 기준</span><span>R19 멕시코시티 종료 · 다음 R20 상파울루</span></p>
+    <p class="stamp" style="margin:0"><span><b>2026.11.30 월</b> 기준</span><span>R22 카타르 종료 · 다음 R23 아부다비(최종전)</span></p>
   </div>
 </header>
 <nav class="nav" aria-label="섹션 이동">
@@ -293,33 +296,33 @@ html{background:#15151E}body{margin:0}[hidden]{display:none!important}img{max-wi
     <div class="grid">
       <div>
         <div class="lights" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></div>
-        <div class="tags"><span class="tag red">커버스토리</span><span class="tag line">11월 1일 · 멕시코시티</span></div>
-        <h1 id="h-cover">안토넬리, 역대 최연소 F1 월드 챔피언에 오르다</h1>
-        <div class="mega" aria-label="20세 68일"><span class="n">20</span><span class="u">세</span><span class="n">68</span><span class="u">일</span></div>
-        <p class="mega-cap"><b>역대 최연소 월드 챔피언.</b> 종전 기록은 2010년 제바스티안 페텔의 23세 134일이었다.</p>
+        <div class="tags"><span class="tag red">커버스토리</span><span class="tag line">11월 29일 · 카타르</span></div>
+        <h1 id="h-cover">안토넬리, 카타르에서 시즌 10승 달성…러셀은 바닥 파편에 발목</h1>
+        <div class="mega" aria-label="시즌 10승, 427점"><span class="n">10</span><span class="u">승</span><span class="n">427</span><span class="u">점</span></div>
+        <p class="mega-cap"><b>시즌 10승, 427점.</b> 2위 페르스타펜(316점)과 111점 차입니다. 드라이버 타이틀은 11월 1일 멕시코시티에서 이미 확정됐습니다.</p>
         <div class="prose">
-          <p>메르세데스의 키미 안토넬리가 멕시코시티 그랑프리에서 3위로 결승선을 통과하며 2026 드라이버즈 타이틀을 확정했다. 레이스 전 2위 러셀과의 격차가 123점이었고, 9위 안에만 들면 우승이 결정되는 상황이었다.</p>
-          <p>이탈리아 선수로는 1953년 알베르토 아스카리 이후 처음이고, F1 역사상 36번째 월드 챔피언이다. 안토넬리는 올 시즌 19경기 중 9경기에서 우승했다.</p>
+          <p>메르세데스의 키미 안토넬리가 카타르 그랑프리에서 우승해 올 시즌 10번째 승리를 거뒀다. 폴 포지션에서 출발해 중반까지 선두를 지킨 팀 동료 조지 러셀은 2랩부터 차량 바닥에 낀 파편 때문에 공력 손상을 입었고, 안토넬리가 깨끗한 피트스톱으로 선두를 가져갔다. 러셀은 31.476초 뒤 2위, 맥라렌의 피아스트리가 3위였다.</p>
+          <p>이제 시즌에는 12월 6일 아부다비 최종전 한 경기만 남았다. 페르스타펜은 러셀과 34점 차(한 경기 최대 득점 25점)라 2위를 확정했고, 드라이버 3위는 러셀(282점), 해밀턴(275점), 노리스(274점)가 다툰다.</p>
         </div>
         <ul class="facts">
-          <li><b>9승</b>2026 시즌 우승</li>
-          <li><b>1953년 이후</b>첫 이탈리아 챔피언</li>
-          <li><b>36번째</b>역대 월드 챔피언</li>
+          <li><b>10승</b>2026 시즌 우승</li>
+          <li><b>13 / 22</b>메르세데스 우승 횟수</li>
+          <li><b>111점</b>2위와의 점수 차</li>
         </ul>
       </div>
 
       <aside class="card podium-card" aria-labelledby="h-mex">
-        <span class="tag red" style="margin-bottom:12px">R19 · 최신 결과</span>
-        <h2 id="h-mex">멕시코시티 그랑프리</h2>
-        <p class="meta">11월 1일 · 71랩 · 결승 기준</p>
+        <span class="tag red" style="margin-bottom:12px">R22 · 최신 결과</span>
+        <h2 id="h-mex">카타르 그랑프리</h2>
+        <p class="meta">11월 29일 · 57랩 · 결승 기준</p>
         <div class="pods">
-          <div class="pod"><span class="rk"><span class="medal" aria-hidden="true">🥇</span>우승</span><span class="who"><b>맥스 페르스타펜</b> <em>VER</em><small style="display:block">레드불 레이싱</small></span><span class="tm">2:20:28.772</span></div>
-          <div class="pod"><span class="rk"><span class="medal" aria-hidden="true">🥈</span>2위</span><span class="who"><b>루이스 해밀턴</b> <em>HAM</em><small style="display:block">페라리</small></span><span class="tm">+0.799</span></div>
-          <div class="pod"><span class="rk"><span class="medal" aria-hidden="true">🥉</span>3위</span><span class="who"><b>키미 안토넬리</b> <em>ANT</em><small style="display:block">메르세데스</small></span><span class="tm">+4.006</span></div>
+          <div class="pod"><span class="rk"><span class="medal" aria-hidden="true">🥇</span>우승</span><span class="who"><b>키미 안토넬리</b> <em>ANT</em><small style="display:block">메르세데스</small></span><span class="tm">1:23:58.209</span></div>
+          <div class="pod"><span class="rk"><span class="medal" aria-hidden="true">🥈</span>2위</span><span class="who"><b>조지 러셀</b> <em>RUS</em><small style="display:block">메르세데스</small></span><span class="tm">+31.476</span></div>
+          <div class="pod"><span class="rk"><span class="medal" aria-hidden="true">🥉</span>3위</span><span class="who"><b>오스카 피아스트리</b> <em>PIA</em><small style="display:block">맥라렌</small></span><span class="tm">+33.017</span></div>
         </div>
         <ul class="notes">
-          <li class="evt"><svg class="ic" aria-hidden="true"><use href="#i-sc"/></svg><span><b>세이프티 카</b> 59랩, 피아스트리와 린드블라드의 접촉으로 투입</span></li>
-          <li class="evt"><span><b>알핀 포인트 박탈</b> 알핀 두 드라이버는 페널티로 이 경기 포인트를 받지 못했다(F1.com 보도)</span></li>
+          <li class="evt"><svg class="ic" aria-hidden="true"><use href="#i-vsc"/></svg><span><b>VSC</b> 2회, 초반과 11랩 부근 파편 제거 때 투입</span></li>
+          <li class="evt"><span><b>4~5위</b> 페르스타펜 +34.254, 노리스 +39.131</span></li>
         </ul>
       </aside>
     </div>
@@ -328,21 +331,21 @@ html{background:#15151E}body{margin:0}[hidden]{display:none!important}img{max-wi
 
 <div class="band" aria-label="시즌 요약">
   <div class="in">
-    <div class="st"><div class="v">19<em>/23</em></div><div class="l">종료된 라운드</div></div>
-    <div class="st"><div class="v">6<em>명</em></div><div class="l">그랑프리 우승자 (19경기)</div></div>
-    <div class="st"><div class="v">12<em>/19</em></div><div class="l">메르세데스 우승 횟수</div></div>
-    <div class="st"><div class="v">4<em>경기</em></div><div class="l">남은 라운드, 12월 6일 종료 예정</div></div>
+    <div class="st"><div class="v">22<em>/23</em></div><div class="l">종료된 라운드</div></div>
+    <div class="st"><div class="v">6<em>명</em></div><div class="l">그랑프리 우승자 (22경기)</div></div>
+    <div class="st"><div class="v">13<em>/22</em></div><div class="l">메르세데스 우승 횟수</div></div>
+    <div class="st"><div class="v">1<em>경기</em></div><div class="l">남은 라운드, 12월 6일 아부다비</div></div>
   </div>
 </div>
 
 <section class="sec" aria-labelledby="h-more">
   <div class="in">
-    <div class="sec-h"><div><span class="eyebrow">Features</span><h2 id="h-more">이번 시즌 읽을거리</h2></div><p>공식 결과 기록을 바탕으로 정리한 시즌 분석입니다.</p></div>
+    <div class="sec-h"><div><span class="eyebrow">Features</span><h2 id="h-more">이번 시즌 읽을거리</h2></div><p>공식 결과 기록과 보도를 바탕으로 정리한 시즌 분석입니다.</p></div>
     <div class="cards news">
-      <article class="card"><span class="kicker">시즌 분석 · R02–R18</span><h3>안토넬리의 9승, 5연승에서 시작됐다</h3><p>중국에서 모나코까지 2라운드부터 6라운드까지 5연승을 쌓았고, 이후 벨기에·이탈리아·스페인·미국을 더해 9승을 채웠다. 같은 팀 러셀은 호주·오스트리아·아제르바이잔에서 3승을 거뒀다.</p><p class="by">출처: formula1.com 레이스 결과</p></article>
-      <article class="card"><span class="kicker">드라이버 · 노리스</span><h3>디펜딩 챔피언의 2026은 6위</h3><p>2025 챔피언 랜도 노리스는 헝가리와 네덜란드에서 2승을 올렸지만 공식 드라이버 순위 페이지 기준 6위(211점)에 머물렀다. 시즌 타이틀 방어는 안토넬리가 가져갔다.</p><p class="by">출처: formula1.com 순위·결과</p></article>
-      <article class="card"><span class="kicker">드라이버 · 해밀턴</span><h3>해밀턴이 바르셀로나에서 올 시즌 유일한 우승</h3><p>6월 14일 바르셀로나-카탈루냐 그랑프리에서 우승했다. 중국·캐나다·모나코·영국·바레인에서 포디엄에 올랐고, 멕시코에서도 2위로 마쳤다.</p><p class="by">출처: formula1.com 레이스 결과</p></article>
-      <article class="card"><span class="kicker">드라이버 · 페르스타펜</span><h3>타이틀은 멀어졌어도 최근 4경기 3승</h3><p>미국 그랑프리 직후 수학적으로 타이틀 경쟁에서 탈락했지만, 10월 이후 바레인·싱가포르·멕시코를 이겼다. 멕시코에서는 해밀턴을 0.799초 차로 따돌렸다.</p><p class="by">출처: formula1.com, Al Jazeera</p></article>
+      <article class="card"><span class="kicker">챔피언십 · R19 멕시코시티</span><h3>안토넬리, 20세 68일에 최연소 월드 챔피언</h3><p>11월 1일 멕시코시티에서 3위로 결승선을 통과해 2026 드라이버즈 타이틀을 확정했다. 종전 기록인 제바스티안 페텔의 23세 134일을 3년 넘게 앞당겼고, 이탈리아 선수로는 1953년 알베르토 아스카리 이후 처음이다.</p><p class="by">출처: ESPN, formula1.com</p></article>
+      <article class="card"><span class="kicker">컨스트럭터즈 · R20 상파울루</span><h3>메르세데스, 3경기를 남기고 컨스트럭터즈 타이틀 확정</h3><p>11월 8일 브라질 그랑프리에서 러셀이 4위, 안토넬리가 5위로 마쳐 2021년 이후 첫, 통산 9번째 팀 타이틀을 확정했다. 레이스는 폴에서 출발해 첫 코너에서 선두를 내줬던 노리스가 되찾아 우승했고, 21번 그리드의 페르스타펜이 2위, 하자르가 3위였다.</p><p class="by">출처: Crash.net (2026.11.08)</p></article>
+      <article class="card"><span class="kicker">레이스 · R21 라스베이거스</span><h3>페르스타펜, 라스베이거스에서 폴 투 윈</h3><p>11월 21일 50랩 레이스에서 폴 포지션의 페르스타펜이 개인 세 번째 라스베이거스 우승을 차지했다. 노리스가 0.639초 차 2위, 피아스트리가 3위였다. 러셀은 48랩에 안토넬리를 공격하다 배리어에 부딪혀 9위로 밀렸다.</p><p class="by">출처: formula1.com</p></article>
+      <article class="card"><span class="kicker">최종전 전망 · R23 아부다비</span><h3>남은 한 경기에서 가려질 순위</h3><p>드라이버 3위는 러셀 282점, 해밀턴 275점, 노리스 274점 순이다. 컨스트럭터즈 3위는 레드불과 맥라렌이 456점으로 같고, 우승 횟수는 레드불 4승, 맥라렌 3승이다. 7위 하스(31점)와 아우디(29점)도 2점 차다.</p><p class="by">출처: formula1.com 순위·결과, Crash.net</p></article>
     </div>
   </div>
 </section>
@@ -350,55 +353,57 @@ html{background:#15151E}body{margin:0}[hidden]{display:none!important}img{max-wi
 <section class="sec" id="standings" aria-labelledby="h-stand">
   <div class="in">
     <div class="sec-h"><div><span class="eyebrow">Standings</span><h2 id="h-stand">2026 시즌 순위</h2></div><p>공식 순위 페이지(formula1.com/en/results/2026)에 표기된 값을 그대로 옮겼습니다.</p></div>
-    <div class="notice"><svg class="ic" aria-hidden="true"><use href="#i-yellow"/></svg><div><b>데이터 안내</b> 팀 순위는 멕시코시티 GP까지 반영돼 있습니다. 드라이버 순위 페이지는 11월 2일(KST) 확인 시점에 라운드 표기가 없고, 전체 점수 합계가 팀 순위보다 101점(한 경기 분량) 적습니다. 멕시코 GP 반영 전 집계로 보이며, 공식 페이지가 갱신되면 함께 바뀌어야 합니다.</div></div>
+    <div class="notice"><svg class="ic" aria-hidden="true"><use href="#i-yellow"/></svg><div><b>데이터 안내</b> 팀 순위는 공식 페이지(카타르 GP 반영)를 그대로 옮겼습니다. 드라이버 순위는 확인 시점의 공식 페이지가 라스베이거스 GP까지만 반영돼 있어, 카타르 GP 득점(1~10위 25·18·15·12·10·8·6·4·2·1점)을 더해 만들었습니다. 결과는 Crash.net의 카타르 GP 후 순위표와 25명 모두 일치합니다. 레드불(456점)과 레이싱 불스(116점)는 팀 점수가 드라이버 점수 합계(442점, 130점)와 14점씩 달라서 공식 표기를 그대로 두었습니다.</div></div>
     <div class="tabs" role="tablist" aria-label="순위 종류">
       <button class="tab" role="tab" id="tab-d" aria-selected="true" aria-controls="p-d">드라이버 순위</button>
       <button class="tab" role="tab" id="tab-t" aria-selected="false" aria-controls="p-t">팀 순위</button>
     </div>
     <div class="tbl" id="p-d" role="tabpanel" aria-labelledby="tab-d">
       <div class="scroll"><table class="board">
-        <caption>드라이버 챔피언십 · 점수 · 1위와의 점수 차</caption>
+        <caption>드라이버 챔피언십 · 점수 · 1위와의 점수 차 (카타르 GP 반영)</caption>
         <thead><tr><th scope="col">순위</th><th scope="col">드라이버 · 소속</th><th scope="col" class="th-gap">1위 대비</th><th scope="col" style="text-align:right">점수</th></tr></thead>
-        <tbody><tr class="row top3"><th scope="row" class="pos"><span class="medal" aria-hidden="true">🥇</span>1위</th><td class="who"><b>키미 안토넬리</b> <span class="code">ANT</span><small>Kimi Antonelli · ITA · 메르세데스</small></td><td class="gap">—</td><td class="pts"><span class="n">365</span><i class="bar" style="--w:100.0%"></i></td></tr>
-<tr class="row top3"><th scope="row" class="pos"><span class="medal" aria-hidden="true">🥈</span>2위</th><td class="who"><b>조지 러셀</b> <span class="code">RUS</span><small>George Russell · GBR · 메르세데스</small></td><td class="gap">−123</td><td class="pts"><span class="n">242</span><i class="bar" style="--w:66.3%"></i></td></tr>
-<tr class="row top3"><th scope="row" class="pos"><span class="medal" aria-hidden="true">🥉</span>3위</th><td class="who"><b>루이스 해밀턴</b> <span class="code">HAM</span><small>Lewis Hamilton · GBR · 페라리</small></td><td class="gap">−124</td><td class="pts"><span class="n">241</span><i class="bar" style="--w:66.0%"></i></td></tr>
-<tr class="row"><th scope="row" class="pos">4</th><td class="who"><b>맥스 페르스타펜</b> <span class="code">VER</span><small>Max Verstappen · NED · 레드불 레이싱</small></td><td class="gap">−129</td><td class="pts"><span class="n">236</span><i class="bar" style="--w:64.7%"></i></td></tr>
-<tr class="row"><th scope="row" class="pos">5</th><td class="who"><b>샤를 르클레르</b> <span class="code">LEC</span><small>Charles Leclerc · MON · 페라리</small></td><td class="gap">−132</td><td class="pts"><span class="n">233</span><i class="bar" style="--w:63.8%"></i></td></tr>
-<tr class="row"><th scope="row" class="pos">6</th><td class="who"><b>랜도 노리스</b> <span class="code">NOR</span><small>Lando Norris · GBR · 맥라렌</small></td><td class="gap">−154</td><td class="pts"><span class="n">211</span><i class="bar" style="--w:57.8%"></i></td></tr>
-<tr class="row"><th scope="row" class="pos">7</th><td class="who"><b>오스카 피아스트리</b> <span class="code">PIA</span><small>Oscar Piastri · AUS · 맥라렌</small></td><td class="gap">−221</td><td class="pts"><span class="n">144</span><i class="bar" style="--w:39.5%"></i></td></tr>
-<tr class="row"><th scope="row" class="pos">8</th><td class="who"><b>이삭 하자르</b> <span class="code">HAD</span><small>Isack Hadjar · FRA · 레드불 레이싱</small></td><td class="gap">−260</td><td class="pts"><span class="n">105</span><i class="bar" style="--w:28.8%"></i></td></tr>
-<tr class="row"><th scope="row" class="pos">9</th><td class="who"><b>리암 로슨</b> <span class="code">LAW</span><small>Liam Lawson · NZL · 레이싱 불스</small></td><td class="gap">−288</td><td class="pts"><span class="n">77</span><i class="bar" style="--w:21.1%"></i></td></tr>
-<tr class="row"><th scope="row" class="pos">10</th><td class="who"><b>피에르 가슬리</b> <span class="code">GAS</span><small>Pierre Gasly · FRA · 알핀</small></td><td class="gap">−323</td><td class="pts"><span class="n">42</span><i class="bar" style="--w:11.5%"></i></td></tr>
-<tr class="row"><th scope="row" class="pos">11</th><td class="who"><b>아르비드 린드블라드</b> <span class="code">LIN</span><small>Arvid Lindblad · GBR · 레이싱 불스</small></td><td class="gap">−327</td><td class="pts"><span class="n">38</span><i class="bar" style="--w:10.4%"></i></td></tr>
-<tr class="row"><th scope="row" class="pos">12</th><td class="who"><b>프랑코 콜라핀토</b> <span class="code">COL</span><small>Franco Colapinto · ARG · 알핀</small></td><td class="gap">−338</td><td class="pts"><span class="n">27</span><i class="bar" style="--w:7.4%"></i></td></tr>
-<tr class="row"><th scope="row" class="pos">13</th><td class="who"><b>올리버 베어먼</b> <span class="code">BEA</span><small>Oliver Bearman · GBR · 하스 F1 팀</small></td><td class="gap">−342</td><td class="pts"><span class="n">23</span><i class="bar" style="--w:6.3%"></i></td></tr>
-<tr class="row"><th scope="row" class="pos">14</th><td class="who"><b>니코 휠켄베르크</b> <span class="code">HUL</span><small>Nico Hulkenberg · GER · 아우디</small></td><td class="gap">−352</td><td class="pts"><span class="n">13</span><i class="bar" style="--w:3.6%"></i></td></tr>
-<tr class="row"><th scope="row" class="pos">15</th><td class="who"><b>가브리엘 보르톨레투</b> <span class="code">BOR</span><small>Gabriel Bortoleto · BRA · 아우디</small></td><td class="gap">−355</td><td class="pts"><span class="n">10</span><i class="bar" style="--w:2.7%"></i></td></tr>
-<tr class="row"><th scope="row" class="pos">16</th><td class="who"><b>에스테반 오콘</b> <span class="code">OCO</span><small>Esteban Ocon · FRA · 하스 F1 팀</small></td><td class="gap">−358</td><td class="pts"><span class="n">7</span><i class="bar" style="--w:1.9%"></i></td></tr>
-<tr class="row"><th scope="row" class="pos">17</th><td class="who"><b>페르난도 알론소</b> <span class="code">ALO</span><small>Fernando Alonso · ESP · 애스턴 마틴</small></td><td class="gap">−358</td><td class="pts"><span class="n">7</span><i class="bar" style="--w:1.9%"></i></td></tr>
-<tr class="row"><th scope="row" class="pos">18</th><td class="who"><b>카를로스 사인츠</b> <span class="code">SAI</span><small>Carlos Sainz · ESP · 윌리엄스</small></td><td class="gap">−358</td><td class="pts"><span class="n">7</span><i class="bar" style="--w:1.9%"></i></td></tr>
-<tr class="row"><th scope="row" class="pos">19</th><td class="who"><b>알렉산더 알본</b> <span class="code">ALB</span><small>Alexander Albon · THA · 윌리엄스</small></td><td class="gap">−360</td><td class="pts"><span class="n">5</span><i class="bar" style="--w:1.4%"></i></td></tr>
-<tr class="row"><th scope="row" class="pos">20</th><td class="who"><b>유키 쓰노다</b> <span class="code">TSU</span><small>Yuki Tsunoda · JPN · 레이싱 불스</small></td><td class="gap">−364</td><td class="pts"><span class="n">1</span><i class="bar" style="--w:0.3%"></i></td></tr>
-<tr class="row"><th scope="row" class="pos">21</th><td class="who"><b>랜스 스트롤</b> <span class="code">STR</span><small>Lance Stroll · CAN · 애스턴 마틴</small></td><td class="gap">−365</td><td class="pts"><span class="n">0</span><i class="bar" style="--w:0.0%"></i></td></tr>
-<tr class="row"><th scope="row" class="pos">22</th><td class="who"><b>발테리 보타스</b> <span class="code">BOT</span><small>Valtteri Bottas · FIN · 캐딜락</small></td><td class="gap">−365</td><td class="pts"><span class="n">0</span><i class="bar" style="--w:0.0%"></i></td></tr>
-<tr class="row"><th scope="row" class="pos">23</th><td class="who"><b>세르히오 페레스</b> <span class="code">PER</span><small>Sergio Perez · MEX · 캐딜락</small></td><td class="gap">−365</td><td class="pts"><span class="n">0</span><i class="bar" style="--w:0.0%"></i></td></tr></tbody>
+        <tbody><tr class="row top3"><th scope="row" class="pos"><span class="medal" aria-hidden="true">🥇</span>1위</th><td class="who"><b>키미 안토넬리</b> <span class="code">ANT</span><span class="champ">🏆 월드 챔피언</span><small>Kimi Antonelli · ITA · 메르세데스</small></td><td class="gap">—</td><td class="pts"><span class="n">427</span><i class="bar" style="--w:100.0%"></i></td></tr>
+<tr class="row top3"><th scope="row" class="pos"><span class="medal" aria-hidden="true">🥈</span>2위</th><td class="who"><b>맥스 페르스타펜</b> <span class="code">VER</span><small>Max Verstappen · NED · 레드불 레이싱</small></td><td class="gap">−111</td><td class="pts"><span class="n">316</span><i class="bar" style="--w:74.0%"></i></td></tr>
+<tr class="row top3"><th scope="row" class="pos"><span class="medal" aria-hidden="true">🥉</span>3위</th><td class="who"><b>조지 러셀</b> <span class="code">RUS</span><small>George Russell · GBR · 메르세데스</small></td><td class="gap">−145</td><td class="pts"><span class="n">282</span><i class="bar" style="--w:66.0%"></i></td></tr>
+<tr class="row"><th scope="row" class="pos">4</th><td class="who"><b>루이스 해밀턴</b> <span class="code">HAM</span><small>Lewis Hamilton · GBR · 페라리</small></td><td class="gap">−152</td><td class="pts"><span class="n">275</span><i class="bar" style="--w:64.4%"></i></td></tr>
+<tr class="row"><th scope="row" class="pos">5</th><td class="who"><b>랜도 노리스</b> <span class="code">NOR</span><small>Lando Norris · GBR · 맥라렌</small></td><td class="gap">−153</td><td class="pts"><span class="n">274</span><i class="bar" style="--w:64.2%"></i></td></tr>
+<tr class="row"><th scope="row" class="pos">6</th><td class="who"><b>샤를 르클레르</b> <span class="code">LEC</span><small>Charles Leclerc · MON · 페라리</small></td><td class="gap">−171</td><td class="pts"><span class="n">256</span><i class="bar" style="--w:60.0%"></i></td></tr>
+<tr class="row"><th scope="row" class="pos">7</th><td class="who"><b>오스카 피아스트리</b> <span class="code">PIA</span><small>Oscar Piastri · AUS · 맥라렌</small></td><td class="gap">−245</td><td class="pts"><span class="n">182</span><i class="bar" style="--w:42.6%"></i></td></tr>
+<tr class="row"><th scope="row" class="pos">8</th><td class="who"><b>이삭 하자르</b> <span class="code">HAD</span><small>Isack Hadjar · FRA · 레드불 레이싱</small></td><td class="gap">−301</td><td class="pts"><span class="n">126</span><i class="bar" style="--w:29.5%"></i></td></tr>
+<tr class="row"><th scope="row" class="pos">9</th><td class="who"><b>리암 로슨</b> <span class="code">LAW</span><small>Liam Lawson · NZL · 레이싱 불스</small></td><td class="gap">−336</td><td class="pts"><span class="n">91</span><i class="bar" style="--w:21.3%"></i></td></tr>
+<tr class="row"><th scope="row" class="pos">10</th><td class="who"><b>피에르 가슬리</b> <span class="code">GAS</span><small>Pierre Gasly · FRA · 알핀</small></td><td class="gap">−375</td><td class="pts"><span class="n">52</span><i class="bar" style="--w:12.2%"></i></td></tr>
+<tr class="row"><th scope="row" class="pos">11</th><td class="who"><b>아르비드 린드블라드</b> <span class="code">LIN</span><small>Arvid Lindblad · GBR · 레이싱 불스</small></td><td class="gap">−389</td><td class="pts"><span class="n">38</span><i class="bar" style="--w:8.9%"></i></td></tr>
+<tr class="row"><th scope="row" class="pos">12</th><td class="who"><b>프랑코 콜라핀토</b> <span class="code">COL</span><small>Franco Colapinto · ARG · 알핀</small></td><td class="gap">−392</td><td class="pts"><span class="n">35</span><i class="bar" style="--w:8.2%"></i></td></tr>
+<tr class="row"><th scope="row" class="pos">13</th><td class="who"><b>올리버 베어먼</b> <span class="code">BEA</span><small>Oliver Bearman · GBR · 하스 F1 팀</small></td><td class="gap">−404</td><td class="pts"><span class="n">23</span><i class="bar" style="--w:5.4%"></i></td></tr>
+<tr class="row"><th scope="row" class="pos">14</th><td class="who"><b>가브리엘 보르톨레투</b> <span class="code">BOR</span><small>Gabriel Bortoleto · BRA · 아우디</small></td><td class="gap">−412</td><td class="pts"><span class="n">15</span><i class="bar" style="--w:3.5%"></i></td></tr>
+<tr class="row"><th scope="row" class="pos">15</th><td class="who"><b>니코 휠켄베르크</b> <span class="code">HUL</span><small>Nico Hulkenberg · GER · 아우디</small></td><td class="gap">−413</td><td class="pts"><span class="n">14</span><i class="bar" style="--w:3.3%"></i></td></tr>
+<tr class="row"><th scope="row" class="pos">16</th><td class="who"><b>카를로스 사인츠</b> <span class="code">SAI</span><small>Carlos Sainz · ESP · 윌리엄스</small></td><td class="gap">−416</td><td class="pts"><span class="n">11</span><i class="bar" style="--w:2.6%"></i></td></tr>
+<tr class="row"><th scope="row" class="pos">17</th><td class="who"><b>에스테반 오콘</b> <span class="code">OCO</span><small>Esteban Ocon · FRA · 하스 F1 팀</small></td><td class="gap">−420</td><td class="pts"><span class="n">7</span><i class="bar" style="--w:1.6%"></i></td></tr>
+<tr class="row"><th scope="row" class="pos">18</th><td class="who"><b>페르난도 알론소</b> <span class="code">ALO</span><small>Fernando Alonso · ESP · 애스턴 마틴</small></td><td class="gap">−420</td><td class="pts"><span class="n">7</span><i class="bar" style="--w:1.6%"></i></td></tr>
+<tr class="row"><th scope="row" class="pos">19</th><td class="who"><b>알렉산더 알본</b> <span class="code">ALB</span><small>Alexander Albon · THA · 윌리엄스</small></td><td class="gap">−422</td><td class="pts"><span class="n">5</span><i class="bar" style="--w:1.2%"></i></td></tr>
+<tr class="row"><th scope="row" class="pos">20</th><td class="who"><b>유키 쓰노다</b> <span class="code">TSU</span><small>Yuki Tsunoda · JPN · 레이싱 불스</small></td><td class="gap">−426</td><td class="pts"><span class="n">1</span><i class="bar" style="--w:0.2%"></i></td></tr>
+<tr class="row"><th scope="row" class="pos">21</th><td class="who"><b>료 히라카와</b> <span class="code">HIR</span><small>Ryo Hirakawa · JPN · 하스 F1 팀</small></td><td class="gap">−426</td><td class="pts"><span class="n">1</span><i class="bar" style="--w:0.2%"></i></td></tr>
+<tr class="row"><th scope="row" class="pos">22</th><td class="who"><b>랜스 스트롤</b> <span class="code">STR</span><small>Lance Stroll · CAN · 애스턴 마틴</small></td><td class="gap">−427</td><td class="pts"><span class="n">0</span><i class="bar" style="--w:0.0%"></i></td></tr>
+<tr class="row"><th scope="row" class="pos">23</th><td class="who"><b>발테리 보타스</b> <span class="code">BOT</span><small>Valtteri Bottas · FIN · 캐딜락</small></td><td class="gap">−427</td><td class="pts"><span class="n">0</span><i class="bar" style="--w:0.0%"></i></td></tr>
+<tr class="row"><th scope="row" class="pos">24</th><td class="who"><b>세르히오 페레스</b> <span class="code">PER</span><small>Sergio Perez · MEX · 캐딜락</small></td><td class="gap">−427</td><td class="pts"><span class="n">0</span><i class="bar" style="--w:0.0%"></i></td></tr>
+<tr class="row"><th scope="row" class="pos">25</th><td class="who"><b>라파엘 카마라</b> <span class="code">CAM</span><small>Rafael Camara · BRA · 하스 F1 팀</small></td><td class="gap">−427</td><td class="pts"><span class="n">0</span><i class="bar" style="--w:0.0%"></i></td></tr></tbody>
       </table></div>
     </div>
     <div class="tbl" id="p-t" role="tabpanel" aria-labelledby="tab-t" hidden>
       <div class="scroll"><table class="board">
-        <caption>컨스트럭터 챔피언십 · 점수 · 1위와의 점수 차 (멕시코시티 GP 반영)</caption>
+        <caption>컨스트럭터 챔피언십 · 점수 · 1위와의 점수 차 (카타르 GP 반영)</caption>
         <thead><tr><th scope="col">순위</th><th scope="col">팀</th><th scope="col" class="th-gap">1위 대비</th><th scope="col" style="text-align:right">점수</th></tr></thead>
-        <tbody><tr class="row top3"><th scope="row" class="pos"><span class="medal" aria-hidden="true">🥇</span>1위</th><td class="who"><b>메르세데스</b><small>Mercedes</small></td><td class="gap">—</td><td class="pts"><span class="n">630</span><i class="bar" style="--w:100.0%"></i></td></tr>
-<tr class="row top3"><th scope="row" class="pos"><span class="medal" aria-hidden="true">🥈</span>2위</th><td class="who"><b>페라리</b><small>Ferrari</small></td><td class="gap">−126</td><td class="pts"><span class="n">504</span><i class="bar" style="--w:80.0%"></i></td></tr>
-<tr class="row top3"><th scope="row" class="pos"><span class="medal" aria-hidden="true">🥉</span>3위</th><td class="who"><b>레드불 레이싱</b><small>Red Bull Racing</small></td><td class="gap">−248</td><td class="pts"><span class="n">382</span><i class="bar" style="--w:60.6%"></i></td></tr>
-<tr class="row"><th scope="row" class="pos">4</th><td class="who"><b>맥라렌</b><small>McLaren</small></td><td class="gap">−265</td><td class="pts"><span class="n">365</span><i class="bar" style="--w:57.9%"></i></td></tr>
-<tr class="row"><th scope="row" class="pos">5</th><td class="who"><b>레이싱 불스</b><small>Racing Bulls</small></td><td class="gap">−522</td><td class="pts"><span class="n">108</span><i class="bar" style="--w:17.1%"></i></td></tr>
-<tr class="row"><th scope="row" class="pos">6</th><td class="who"><b>알핀</b><small>Alpine</small></td><td class="gap">−561</td><td class="pts"><span class="n">69</span><i class="bar" style="--w:11.0%"></i></td></tr>
-<tr class="row"><th scope="row" class="pos">7</th><td class="who"><b>하스 F1 팀</b><small>Haas F1 Team</small></td><td class="gap">−599</td><td class="pts"><span class="n">31</span><i class="bar" style="--w:4.9%"></i></td></tr>
-<tr class="row"><th scope="row" class="pos">8</th><td class="who"><b>아우디</b><small>Audi</small></td><td class="gap">−603</td><td class="pts"><span class="n">27</span><i class="bar" style="--w:4.3%"></i></td></tr>
-<tr class="row"><th scope="row" class="pos">9</th><td class="who"><b>윌리엄스</b><small>Williams</small></td><td class="gap">−618</td><td class="pts"><span class="n">12</span><i class="bar" style="--w:1.9%"></i></td></tr>
-<tr class="row"><th scope="row" class="pos">10</th><td class="who"><b>애스턴 마틴</b><small>Aston Martin</small></td><td class="gap">−623</td><td class="pts"><span class="n">7</span><i class="bar" style="--w:1.1%"></i></td></tr>
-<tr class="row"><th scope="row" class="pos">11</th><td class="who"><b>캐딜락</b><small>Cadillac</small></td><td class="gap">−630</td><td class="pts"><span class="n">0</span><i class="bar" style="--w:0.0%"></i></td></tr></tbody>
+        <tbody><tr class="row top3"><th scope="row" class="pos"><span class="medal" aria-hidden="true">🥇</span>1위</th><td class="who"><b>메르세데스</b><span class="champ">🏆 컨스트럭터즈 챔피언</span><small>Mercedes</small></td><td class="gap">—</td><td class="pts"><span class="n">709</span><i class="bar" style="--w:100.0%"></i></td></tr>
+<tr class="row top3"><th scope="row" class="pos"><span class="medal" aria-hidden="true">🥈</span>2위</th><td class="who"><b>페라리</b><small>Ferrari</small></td><td class="gap">−178</td><td class="pts"><span class="n">531</span><i class="bar" style="--w:74.9%"></i></td></tr>
+<tr class="row top3"><th scope="row" class="pos"><span class="medal" aria-hidden="true">🥉</span>3위</th><td class="who"><b>레드불 레이싱</b><small>Red Bull Racing</small></td><td class="gap">−253</td><td class="pts"><span class="n">456</span><i class="bar" style="--w:64.3%"></i></td></tr>
+<tr class="row"><th scope="row" class="pos">4</th><td class="who"><b>맥라렌</b><small>McLaren</small></td><td class="gap">−253</td><td class="pts"><span class="n">456</span><i class="bar" style="--w:64.3%"></i></td></tr>
+<tr class="row"><th scope="row" class="pos">5</th><td class="who"><b>레이싱 불스</b><small>Racing Bulls</small></td><td class="gap">−593</td><td class="pts"><span class="n">116</span><i class="bar" style="--w:16.4%"></i></td></tr>
+<tr class="row"><th scope="row" class="pos">6</th><td class="who"><b>알핀</b><small>Alpine</small></td><td class="gap">−622</td><td class="pts"><span class="n">87</span><i class="bar" style="--w:12.3%"></i></td></tr>
+<tr class="row"><th scope="row" class="pos">7</th><td class="who"><b>하스 F1 팀</b><small>Haas F1 Team</small></td><td class="gap">−678</td><td class="pts"><span class="n">31</span><i class="bar" style="--w:4.4%"></i></td></tr>
+<tr class="row"><th scope="row" class="pos">8</th><td class="who"><b>아우디</b><small>Audi</small></td><td class="gap">−680</td><td class="pts"><span class="n">29</span><i class="bar" style="--w:4.1%"></i></td></tr>
+<tr class="row"><th scope="row" class="pos">9</th><td class="who"><b>윌리엄스</b><small>Williams</small></td><td class="gap">−693</td><td class="pts"><span class="n">16</span><i class="bar" style="--w:2.3%"></i></td></tr>
+<tr class="row"><th scope="row" class="pos">10</th><td class="who"><b>애스턴 마틴</b><small>Aston Martin</small></td><td class="gap">−702</td><td class="pts"><span class="n">7</span><i class="bar" style="--w:1.0%"></i></td></tr>
+<tr class="row"><th scope="row" class="pos">11</th><td class="who"><b>캐딜락</b><small>Cadillac</small></td><td class="gap">−709</td><td class="pts"><span class="n">0</span><i class="bar" style="--w:0.0%"></i></td></tr></tbody>
       </table></div>
     </div>
   </div>
@@ -406,22 +411,22 @@ html{background:#15151E}body{margin:0}[hidden]{display:none!important}img{max-wi
 
 <section class="sec" id="results" aria-labelledby="h-res">
   <div class="in">
-    <div class="sec-h"><div><span class="eyebrow">Race results</span><h2 id="h-res">그랑프리별 포디엄</h2></div><p>19개 그랑프리의 결승 1~3위와 우승 기록입니다. 우승자로 걸러 볼 수 있습니다.</p></div>
+    <div class="sec-h"><div><span class="eyebrow">Race results</span><h2 id="h-res">그랑프리별 포디엄</h2></div><p>22개 그랑프리의 결승 1~3위와 우승 기록입니다. 우승자로 걸러 볼 수 있습니다.</p></div>
     <div class="split">
-      <div class="rec"><h3>우승 횟수</h3><p>6명이 19경기를 나눠 가졌습니다. 메르세데스가 12승, 레드불 3승, 페라리와 맥라렌이 각 2승입니다.</p></div>
-      <ol class="wins" aria-label="드라이버별 우승 횟수"><li><span class="nm"><b>키미 안토넬리</b><small>메르세데스</small></span><span class="track"><i style="--w:100.0%"></i></span><span class="ct">9승</span></li>
-<li><span class="nm"><b>맥스 페르스타펜</b><small>레드불 레이싱</small></span><span class="track"><i style="--w:33.3%"></i></span><span class="ct">3승</span></li>
-<li><span class="nm"><b>조지 러셀</b><small>메르세데스</small></span><span class="track"><i style="--w:33.3%"></i></span><span class="ct">3승</span></li>
-<li><span class="nm"><b>랜도 노리스</b><small>맥라렌</small></span><span class="track"><i style="--w:22.2%"></i></span><span class="ct">2승</span></li>
-<li><span class="nm"><b>루이스 해밀턴</b><small>페라리</small></span><span class="track"><i style="--w:11.1%"></i></span><span class="ct">1승</span></li>
-<li><span class="nm"><b>샤를 르클레르</b><small>페라리</small></span><span class="track"><i style="--w:11.1%"></i></span><span class="ct">1승</span></li></ol>
+      <div class="rec"><h3>우승 횟수</h3><p>6명이 22경기를 나눠 가졌습니다. 메르세데스가 13승(안토넬리 10승, 러셀 3승), 레드불 4승, 맥라렌 3승, 페라리 2승입니다.</p></div>
+      <ol class="wins" aria-label="드라이버별 우승 횟수"><li><span class="nm"><b>키미 안토넬리</b><small>메르세데스</small></span><span class="track"><i style="--w:100.0%"></i></span><span class="ct">10승</span></li>
+<li><span class="nm"><b>맥스 페르스타펜</b><small>레드불 레이싱</small></span><span class="track"><i style="--w:40.0%"></i></span><span class="ct">4승</span></li>
+<li><span class="nm"><b>랜도 노리스</b><small>맥라렌</small></span><span class="track"><i style="--w:30.0%"></i></span><span class="ct">3승</span></li>
+<li><span class="nm"><b>조지 러셀</b><small>메르세데스</small></span><span class="track"><i style="--w:30.0%"></i></span><span class="ct">3승</span></li>
+<li><span class="nm"><b>루이스 해밀턴</b><small>페라리</small></span><span class="track"><i style="--w:10.0%"></i></span><span class="ct">1승</span></li>
+<li><span class="nm"><b>샤를 르클레르</b><small>페라리</small></span><span class="track"><i style="--w:10.0%"></i></span><span class="ct">1승</span></li></ol>
     </div>
     <div class="chips" id="win-chips" role="group" aria-label="우승자로 거르기">
-      <button type="button" class="chip" aria-pressed="true" data-win="all">전체 19경기</button>
-<button type="button" class="chip" aria-pressed="false" data-win="ANT">키미 안토넬리 9승</button>
-<button type="button" class="chip" aria-pressed="false" data-win="VER">맥스 페르스타펜 3승</button>
+      <button type="button" class="chip" aria-pressed="true" data-win="all">전체 22경기</button>
+<button type="button" class="chip" aria-pressed="false" data-win="ANT">키미 안토넬리 10승</button>
+<button type="button" class="chip" aria-pressed="false" data-win="VER">맥스 페르스타펜 4승</button>
+<button type="button" class="chip" aria-pressed="false" data-win="NOR">랜도 노리스 3승</button>
 <button type="button" class="chip" aria-pressed="false" data-win="RUS">조지 러셀 3승</button>
-<button type="button" class="chip" aria-pressed="false" data-win="NOR">랜도 노리스 2승</button>
 <button type="button" class="chip" aria-pressed="false" data-win="HAM">루이스 해밀턴 1승</button>
 <button type="button" class="chip" aria-pressed="false" data-win="LEC">샤를 르클레르 1승</button>
     </div>
@@ -445,29 +450,34 @@ html{background:#15151E}body{margin:0}[hidden]{display:none!important}img{max-wi
 <article class="card race" data-win="VER"><header><span class="rd">R17</span><span class="dt">10월 11일 · 62랩</span></header><h3>싱가포르 그랑프리</h3><p class="sub">Singapore</p><div class="pods"><div class="pod"><span class="rk"><span class="medal" aria-hidden="true">🥇</span>우승</span><span class="who"><b>맥스 페르스타펜</b> <em>VER</em></span><span class="tm">1:42:00.785</span></div><div class="pod"><span class="rk"><span class="medal" aria-hidden="true">🥈</span>2위</span><span class="who"><b>샤를 르클레르</b> <em>LEC</em></span><span class="tm">+7.335</span></div><div class="pod"><span class="rk"><span class="medal" aria-hidden="true">🥉</span>3위</span><span class="who"><b>키미 안토넬리</b> <em>ANT</em></span><span class="tm">+24.573</span></div></div></article>
 <article class="card race" data-win="ANT"><header><span class="rd">R18</span><span class="dt">10월 25일 · 56랩</span></header><h3>미국 그랑프리</h3><p class="sub">United States</p><div class="pods"><div class="pod"><span class="rk"><span class="medal" aria-hidden="true">🥇</span>우승</span><span class="who"><b>키미 안토넬리</b> <em>ANT</em></span><span class="tm">1:35:16.650</span></div><div class="pod"><span class="rk"><span class="medal" aria-hidden="true">🥈</span>2위</span><span class="who"><b>샤를 르클레르</b> <em>LEC</em></span><span class="tm">+13.078</span></div><div class="pod"><span class="rk"><span class="medal" aria-hidden="true">🥉</span>3위</span><span class="who"><b>맥스 페르스타펜</b> <em>VER</em></span><span class="tm">+17.485</span></div></div></article>
 <article class="card race" data-win="VER"><header><span class="rd">R19</span><span class="dt">11월 1일 · 71랩</span></header><h3>멕시코시티 그랑프리</h3><p class="sub">Mexico</p><div class="pods"><div class="pod"><span class="rk"><span class="medal" aria-hidden="true">🥇</span>우승</span><span class="who"><b>맥스 페르스타펜</b> <em>VER</em></span><span class="tm">2:20:28.772</span></div><div class="pod"><span class="rk"><span class="medal" aria-hidden="true">🥈</span>2위</span><span class="who"><b>루이스 해밀턴</b> <em>HAM</em></span><span class="tm">+0.799</span></div><div class="pod"><span class="rk"><span class="medal" aria-hidden="true">🥉</span>3위</span><span class="who"><b>키미 안토넬리</b> <em>ANT</em></span><span class="tm">+4.006</span></div></div><p class="evt"><svg class="ic" aria-hidden="true"><use href="#i-sc"/></svg><span><b>세이프티 카</b> 59랩 · 피아스트리–린드블라드 접촉</span></p></article>
+<article class="card race" data-win="NOR"><header><span class="rd">R20</span><span class="dt">11월 8일 · 71랩</span></header><h3>상파울루 그랑프리</h3><p class="sub">Brazil</p><div class="pods"><div class="pod"><span class="rk"><span class="medal" aria-hidden="true">🥇</span>우승</span><span class="who"><b>랜도 노리스</b> <em>NOR</em></span><span class="tm">1:35:23.504</span></div><div class="pod"><span class="rk"><span class="medal" aria-hidden="true">🥈</span>2위</span><span class="who"><b>맥스 페르스타펜</b> <em>VER</em></span><span class="tm">+14.602</span></div><div class="pod"><span class="rk"><span class="medal" aria-hidden="true">🥉</span>3위</span><span class="who"><b>이삭 하자르</b> <em>HAD</em></span><span class="tm">+24.485</span></div></div><p class="evt"><svg class="ic" aria-hidden="true"><use href="#i-chq"/></svg><span><b>메르세데스 컨스트럭터즈 타이틀 확정</b> 3경기를 남기고 · 2021년 이후 첫 우승</span></p><p class="evt"><span><b>페르스타펜</b> 21번 그리드에서 출발해 2위</span></p></article>
+<article class="card race" data-win="VER"><header><span class="rd">R21</span><span class="dt">11월 21일 · 50랩</span></header><h3>라스베이거스 그랑프리</h3><p class="sub">Las Vegas</p><div class="pods"><div class="pod"><span class="rk"><span class="medal" aria-hidden="true">🥇</span>우승</span><span class="who"><b>맥스 페르스타펜</b> <em>VER</em></span><span class="tm">1:27:39.624</span></div><div class="pod"><span class="rk"><span class="medal" aria-hidden="true">🥈</span>2위</span><span class="who"><b>랜도 노리스</b> <em>NOR</em></span><span class="tm">+0.639</span></div><div class="pod"><span class="rk"><span class="medal" aria-hidden="true">🥉</span>3위</span><span class="who"><b>오스카 피아스트리</b> <em>PIA</em></span><span class="tm">+1.529</span></div></div><p class="evt"><svg class="ic" aria-hidden="true"><use href="#i-sc"/></svg><span><b>세이프티 카</b> 페레스–카마라 접촉 · 25랩에 종료</span></p><p class="evt"><span><b>10초 페널티</b> 해밀턴(코스 이탈 이득), 르클레르(해밀턴과 접촉)</span></p></article>
+<article class="card race" data-win="ANT"><header><span class="rd">R22</span><span class="dt">11월 29일 · 57랩</span></header><h3>카타르 그랑프리</h3><p class="sub">Qatar</p><div class="pods"><div class="pod"><span class="rk"><span class="medal" aria-hidden="true">🥇</span>우승</span><span class="who"><b>키미 안토넬리</b> <em>ANT</em></span><span class="tm">1:23:58.209</span></div><div class="pod"><span class="rk"><span class="medal" aria-hidden="true">🥈</span>2위</span><span class="who"><b>조지 러셀</b> <em>RUS</em></span><span class="tm">+31.476</span></div><div class="pod"><span class="rk"><span class="medal" aria-hidden="true">🥉</span>3위</span><span class="who"><b>오스카 피아스트리</b> <em>PIA</em></span><span class="tm">+33.017</span></div></div><p class="evt"><svg class="ic" aria-hidden="true"><use href="#i-vsc"/></svg><span><b>VSC</b> 2회 · 11랩 부근 파편 제거</span></p><p class="evt"><span><b>러셀</b> 폴에서 출발해 중반까지 선두, 바닥 파편으로 속도를 잃음</span></p></article>
     </div>
   </div>
 </section>
 
 <section class="sec" id="schedule" aria-labelledby="h-sch">
   <div class="in">
-    <div class="sec-h"><div><span class="eyebrow">Calendar</span><h2 id="h-sch">남은 4경기와 세션 안내</h2></div><p>공식 캘린더 기준입니다. 세션별 시간은 공식 일정 페이지에서 확인하세요.</p></div>
+    <div class="sec-h"><div><span class="eyebrow">Calendar</span><h2 id="h-sch">최종전 한 경기와 세션 안내</h2></div><p>공식 캘린더 기준입니다. 세션별 시간은 공식 일정 페이지에서 확인하세요.</p></div>
     <article class="card next" aria-labelledby="h-next">
       <div>
-        <span class="tag red">다음 레이스 · R20</span>
-        <h3 id="h-next">상파울루 그랑프리</h3>
-        <p class="dts" style="font-family:var(--f-mono);font-weight:600;font-size:1.1rem">11월 6일 – 8일 · 브라질</p>
-        <p style="color:var(--fg-dim);margin-top:12px">MSC Cruises Grande Prêmio de São Paulo. 안토넬리가 이미 챔피언을 확정해, 2위 이하 순위와 팀 타이틀이 남은 4경기의 관전 포인트입니다.</p>
-        <div class="btn-row"><a class="btn" href="https://www.formula1.com/en/racing/2026/brazil" target="_blank" rel="noopener noreferrer">공식 일정 보기<span class="sr"> (새 탭에서 열림)</span></a></div>
+        <span class="tag red">시즌 최종전 · R23</span>
+        <h3 id="h-next">아부다비 그랑프리</h3>
+        <p class="dts" style="font-family:var(--f-mono);font-weight:600;font-size:1.1rem">12월 4일 – 6일 · 아랍에미리트</p>
+        <p style="color:var(--fg-dim);margin-top:12px">Etihad Airways Abu Dhabi Grand Prix. 안토넬리의 드라이버 타이틀과 메르세데스의 팀 타이틀은 이미 정해졌습니다. 드라이버 3위·4위, 컨스트럭터즈 3위(레드불·맥라렌 456점 동점)와 7위(하스·아우디)가 마지막 쟁점입니다.</p>
+        <div class="btn-row"><a class="btn" href="https://www.formula1.com/en/racing/2026/united-arab-emirates" target="_blank" rel="noopener noreferrer">공식 일정 보기<span class="sr"> (새 탭에서 열림)</span></a></div>
       </div>
-      <div class="up"><div class="dday" id="dday">11월 6일<small>시작</small></div><small>레이스 위크 시작까지</small></div>
+      <div class="up"><div class="dday" id="dday">12월 4일<small>시작</small></div><small>레이스 위크 시작까지</small></div>
     </article>
     <div class="cards">
-      <article class="card up"><span class="rd">R21</span><h3>라스베이거스 그랑프리</h3><span class="dts">11월 19 – 21일</span><small>미국 · Heineken Las Vegas Grand Prix</small></article>
-      <article class="card up"><span class="rd">R22</span><h3>카타르 그랑프리</h3><span class="dts">11월 27 – 29일</span><small>카타르 · Qatar Airways Qatar Grand Prix</small></article>
-      <article class="card up"><span class="rd">R23</span><h3>아부다비 그랑프리</h3><span class="dts">12월 4 – 6일</span><small>UAE · Etihad Airways Abu Dhabi Grand Prix · 시즌 최종전</small></article>
+      <article class="card up"><span class="rd">FP1</span><h3>프랙티스 1</h3><span class="dts">12월 4일(금) 18:30</span><small>한국시간 · 현지 13:30</small></article>
+      <article class="card up"><span class="rd">FP2</span><h3>프랙티스 2</h3><span class="dts">12월 4일(금) 22:00</span><small>한국시간 · 현지 17:00</small></article>
+      <article class="card up"><span class="rd">FP3</span><h3>프랙티스 3</h3><span class="dts">12월 5일(토) 19:30</span><small>한국시간 · 현지 14:30</small></article>
+      <article class="card up"><span class="rd">Q</span><h3>퀄리파잉</h3><span class="dts">12월 5일(토) 23:00</span><small>한국시간 · 현지 18:00</small></article>
+      <article class="card up"><span class="rd">RACE</span><h3>레이스</h3><span class="dts">12월 6일(일) 22:00</span><small>한국시간 · 현지 17:00 · 58랩</small></article>
     </div>
-    <div class="notice" style="margin-top:20px"><svg class="ic" aria-hidden="true"><use href="#i-yellow"/></svg><div><b>일정 변동 가능성</b> 9월 RacingNews365 보도는 중동 정세 때문에 카타르·아부다비 개최가 불투명하다고 전했습니다. 11월 2일 현재 공식 캘린더에는 두 경기가 모두 표기돼 있으니, 출발 전에 공식 일정을 다시 확인하세요.</div></div>
+    <div class="notice" style="margin-top:20px"><svg class="ic" aria-hidden="true"><use href="#i-yellow"/></svg><div><b>일정 안내</b> 카타르 GP는 11월 29일 예정대로 열렸고, 시즌 최종전 아부다비 GP만 남았습니다. 세션 시간은 외부 보도의 현지 시간(UTC+4)을 한국 시간으로 옮긴 값이며, 이 보도에는 스프린트 세션이 없습니다. 출발 전에 공식 일정에서 다시 확인하세요.</div></div>
 
     <h3 class="sub-h">세션 가이드</h3>
     <p style="color:var(--fg-dim);margin:0 0 18px;max-width:40rem">그랑프리 주말은 두 가지 형식으로 열립니다. 어떤 형식인지는 각 대회 공식 일정에 표시됩니다.</p>
@@ -487,6 +497,7 @@ html{background:#15151E}body{margin:0}[hidden]{display:none!important}img{max-wi
       <li><svg class="ic" aria-hidden="true"><use href="#i-yellow"/></svg><span><b>옐로 플래그</b>코스에 위험이 있습니다. 속도를 줄이고 추월할 수 없습니다.</span></li>
       <li><svg class="ic" aria-hidden="true"><use href="#i-red"/></svg><span><b>레드 플래그</b>사고나 악천후로 세션이 중단됩니다.</span></li>
       <li><svg class="ic" aria-hidden="true"><use href="#i-sc"/></svg><span><b>세이프티 카</b>사고 처리를 위해 선두 앞에 투입돼 차들의 속도를 묶습니다.</span></li>
+      <li><svg class="ic" aria-hidden="true"><use href="#i-vsc"/></svg><span><b>가상 세이프티 카(VSC)</b>코스 위험 구간에서 모든 차가 정해진 속도 이하로 달려야 합니다. 차 사이 간격은 유지됩니다.</span></li>
       <li><svg class="ic" aria-hidden="true"><use href="#i-fl"/></svg><span><b>패스티스트 랩</b>세션에서 가장 빠른 한 바퀴입니다. 타이밍 화면에서 보라색으로 표시됩니다.</span></li>
       <li><svg class="ic" aria-hidden="true"><use href="#i-chq"/></svg><span><b>체커드 플래그</b>레이스나 세션의 종료를 알립니다.</span></li>
     </ul>
@@ -495,23 +506,23 @@ html{background:#15151E}body{margin:0}[hidden]{display:none!important}img{max-wi
 
 <section class="sec" id="korea" aria-labelledby="h-kor">
   <div class="in">
-    <div class="sec-h"><div><span class="eyebrow">Korea</span><h2 id="h-kor">한국 레이싱 뉴스</h2></div><p>2026 오네 슈퍼레이스 챔피언십 소식입니다. 올해로 출범 20주년을 맞았습니다.</p></div>
+    <div class="sec-h"><div><span class="eyebrow">Korea</span><h2 id="h-kor">한국 레이싱 뉴스</h2></div><p>2026 오네 슈퍼레이스 챔피언십 소식입니다. 출범 20주년을 맞은 올해 시즌은 10월 25일에 끝났습니다.</p></div>
     <article class="card kfeature">
       <div>
-        <span class="tag red">챔피언 확정</span>
-        <h3>이창욱, 6라운드 우승으로 2년 연속 6000 클래스 챔피언</h3>
-        <p>금호 SL모터스포츠의 이창욱이 9월 13일 영암 코리아 인터내셔널 서킷에서 열린 6라운드에서 우승했다. 시즌 5승째로, 최종전 결과와 관계없이 드라이버 타이틀을 확정했다. 금호타이어는 타이어 제조사 챔피언도 조기에 확정했다.</p>
+        <span class="tag red">시즌 종료</span>
+        <h3>이창욱, 최종전 더블 라운드를 모두 이기고 2년 연속 6000 클래스 챔피언</h3>
+        <p>금호 SL모터스포츠의 이창욱이 10월 24일 7라운드와 25일 8라운드를 모두 폴 투 윈으로 우승하며 시즌 7승을 채웠다. 8라운드는 21랩 내내 선두를 지켜 2위 장현진(서한GP)을 3.719초 차로 따돌렸다. 드라이버 타이틀은 9월 13일 6라운드에서 이미 확정돼 있었다.</p>
       </div>
       <ul class="kpoints">
         <li><b>🏆 챔피언 이창욱</b>토요타 가주 레이싱 6000 클래스 · 2025, 2026</li>
-        <li><b>시즌 5승</b>6라운드 시점 기록</li>
-        <li><b>금호 SL모터스포츠</b>6라운드 더블 포디엄 (이창욱, 이정우)</li>
+        <li><b>종합 순위</b>1위 이창욱, 2위 이정우(금호 SLM), 3위 황진우(준피티드 레이싱)</li>
+        <li><b>금호 SL모터스포츠</b>팀 챔피언 2년 연속, 금호타이어는 타이어 제조사 챔피언</li>
       </ul>
     </article>
     <div class="cards">
-      <article class="card news"><span class="kicker">5라운드 · 용인 나이트 레이스</span><h3>황진우, 12번 그리드에서 출발해 역전 우승</h3><p>8월 22일 에버랜드 스피드웨이에서 열린 5라운드 6000 클래스 결승에서 준피티드 레이싱의 황진우가 12번 그리드의 불리함을 뒤집었다. 프리우스 PHEV는 이율, 알핀은 김정수, 금호 M은 송덕삼이 이겼다.</p><p class="by">출처: 카위키 (2026.08.24)</p></article>
-      <article class="card news"><span class="kicker">최종전 · 골든 모먼츠</span><h3>용인에서 7·8라운드 더블 라운드로 시즌 마무리</h3><p>10월 24~25일 에버랜드 스피드웨이에서 8개 클래스가 달렸다. 6000 클래스 챔피언은 이미 정해진 상태에서 종합 2위와 다른 클래스 타이틀이 걸렸다. 최종전 결과는 슈퍼레이스 공식 채널에서 확인하세요.</p><p class="by">출처: 위키트리 최종전 프리뷰</p></article>
-      <article class="card news"><span class="kicker">KARA · 카트</span><h3>로탁스 맥스 챌린지, 파주에서 2라운드</h3><p>대한자동차경주협회가 7월 5일 파주 스피드파크(1.2km)에서 2라운드를 열었다. 15랩으로 치른 DD2 클래스는 카즈마 키무라가 10분44초392로 우승했다. 3라운드는 8월 30일 같은 곳에서 열릴 예정이었다.</p><p class="by">출처: 오토뷰 (2026.07.06)</p></article>
+      <article class="card news"><span class="kicker">최종전 · 7라운드 (10월 24일)</span><h3>금호 SLM 원투 피니시, 3위는 헨잔 료마</h3><p>이창욱이 예선 Q2에서 1분52초475로 폴 포지션을 잡고 결승까지 이겼다. 2위 이정우와 함께 금호 SLM이 1·2위를 차지했고, 오네 레이싱의 헨잔 료마가 예선 4위에서 출발해 3위로 들어왔다.</p><p class="by">출처: 일간스포츠 (2026.10.25)</p></article>
+      <article class="card news"><span class="kicker">시즌 결산 · 금호타이어</span><h3>6000 클래스 상위 3위 모두 금호타이어 장착 차량</h3><p>금호타이어는 2년 연속 종합 우승을 차지했다. 드라이버(이창욱), 팀(금호 SL모터스포츠), 타이어 제조사 부문을 모두 가져갔고, 종합 2위 이정우와 3위 황진우도 금호타이어를 썼다.</p><p class="by">출처: 오토뷰 (2026.10.26)</p></article>
+      <article class="card news"><span class="kicker">클래스 챔피언</span><h3>GTA 정원형, GTB 이중훈 등 5개 클래스 챔피언 확정</h3><p>GTA는 정원형(비트알앤디), GTB는 이중훈(레퍼드 레이싱, 2년 연속), 프리우스 PHEV는 강창원(부산과학기술대, 2년 연속), 알핀은 김정수(2년 연속), 금호 M은 김현수(CS 레이싱, 2년 연속)가 챔피언에 올랐다.</p><p class="by">출처: 일간스포츠 (2026.10.25)</p></article>
     </div>
 
     <h3 class="sub-h">2026 시즌 일정</h3>
@@ -523,15 +534,16 @@ html{background:#15151E}body{margin:0}[hidden]{display:none!important}img{max-wi
         <tr><th scope="row" class="rr">R4</th><td class="dd">7월 18일</td><td>인제 스피디움</td><td>강원 국제 모터페스타 · 나이트 레이스</td><td><span class="pill done">종료</span></td></tr>
         <tr><th scope="row" class="rr">R5</th><td class="dd">8월 22일</td><td>용인 에버랜드 스피드웨이</td><td>용인 나이트 레이스</td><td><span class="pill done">종료</span></td></tr>
         <tr><th scope="row" class="rr">R6</th><td class="dd">9월 12–13일</td><td>영암 코리아 인터내셔널 서킷</td><td>전남GT</td><td><span class="pill done">종료</span></td></tr>
-        <tr><th scope="row" class="rr">R7–8</th><td class="dd">10월 24–25일</td><td>용인 에버랜드 스피드웨이</td><td>최종전 골든 모먼츠 · 더블 라운드</td><td><span class="pill">결과 확인 필요</span></td></tr>
+        <tr><th scope="row" class="rr">R7–8</th><td class="dd">10월 24–25일</td><td>용인 에버랜드 스피드웨이</td><td>최종전 골든 모먼츠 · 더블 라운드</td><td><span class="pill done">종료</span></td></tr>
       </tbody>
     </table></div></div>
     <p class="srcs">출처:
+      <a href="https://isplus.com/article/view/isp202610250166" target="_blank" rel="noopener noreferrer">일간스포츠 최종전 결과</a>
+      <a href="https://isplus.com/article/view/isp202610250014" target="_blank" rel="noopener noreferrer">일간스포츠 7라운드</a>
+      <a href="https://www.autoview.co.kr/ko-kr/articles/102219" target="_blank" rel="noopener noreferrer">오토뷰 시즌 결산</a>
       <a href="https://www.autoview.co.kr/ko-kr/articles/101746" target="_blank" rel="noopener noreferrer">오토뷰 6라운드</a>
-      <a href="https://www.carwiki.co.kr/news/1013658" target="_blank" rel="noopener noreferrer">카위키 5라운드</a>
-      <a href="https://www.wikitree.co.kr/articles/1167950" target="_blank" rel="noopener noreferrer">위키트리 최종전</a>
-      <a href="https://cjnews.cj.net/%EC%8A%88%ED%8D%BC%EB%A0%88%EC%9D%B4%EC%8A%A4-2026%EC%8B%9C%EC%A6%8C-%EC%9D%BC%EC%A0%95-%EC%B5%9C%EC%A2%85-%ED%99%95%EC%A0%95/" target="_blank" rel="noopener noreferrer">CJ뉴스 시즌 일정</a>
-      <a href="https://www.autoview.co.kr/ko-kr/articles/100892" target="_blank" rel="noopener noreferrer">오토뷰 KARA 카트</a></p>
+      <a href="https://www.wikitree.co.kr/articles/1159257" target="_blank" rel="noopener noreferrer">위키트리 금호타이어 3관왕</a>
+      <a href="https://cjnews.cj.net/%EC%8A%88%ED%8D%BC%EB%A0%88%EC%9D%B4%EC%8A%A4-2026%EC%8B%9C%EC%A6%8C-%EC%9D%BC%EC%A0%95-%EC%B5%9C%EC%A2%85-%ED%99%95%EC%A0%95/" target="_blank" rel="noopener noreferrer">CJ뉴스 시즌 일정</a></p>
   </div>
 </section>
 
@@ -640,7 +652,7 @@ html{background:#15151E}body{margin:0}[hidden]{display:none!important}img{max-wi
     <div class="cols">
       <div>
         <h2>F1NEWS 에프원뉴스</h2>
-        <p style="margin:0">F1과 한국 레이싱 소식을 함께 보는 웹 매거진입니다. 순위 데이터는 2026년 11월 2일(KST) 확인한 공식 페이지 기준입니다.</p>
+        <p style="margin:0">F1과 한국 레이싱 소식을 함께 보는 웹 매거진입니다. 순위 데이터는 2026년 11월 30일(KST) 확인한 공식 페이지 기준입니다.</p>
       </div>
       <div>
         <h2>데이터 출처</h2>
@@ -650,6 +662,8 @@ html{background:#15151E}body{margin:0}[hidden]{display:none!important}img{max-wi
           <li><a href="https://www.formula1.com/en/results/2026/races" target="_blank" rel="noopener noreferrer">formula1.com 레이스 결과</a></li>
           <li><a href="https://www.formula1.com/en/racing/2026" target="_blank" rel="noopener noreferrer">formula1.com 2026 캘린더</a></li>
           <li><a href="https://www.espn.com/f1/story/_/id/50250037/kimi-antonelli-youngest-f1-world-champion-2026-mexico-city-grand-prix" target="_blank" rel="noopener noreferrer">ESPN 안토넬리 챔피언 기사</a></li>
+          <li><a href="https://www.crash.net/f1/results/1111539/1/new-f1-championship-standings-after-qatar-grand-prix" target="_blank" rel="noopener noreferrer">Crash.net 카타르 GP 후 순위</a></li>
+          <li><a href="https://www.formula1.com/en/latest/article/verstappen-wins-exhilarating-las-vegas-grand-prix-from-norris-and-piastri.2eeBWqekZdir9mdDVK9YVX" target="_blank" rel="noopener noreferrer">formula1.com 라스베이거스 GP 리포트</a></li>
         </ul>
       </div>
     </div>
@@ -683,9 +697,9 @@ html{background:#15151E}body{margin:0}[hidden]{display:none!important}img{max-wi
     $$('#champ-body tr').forEach(function(r){r.hidden=r.getAttribute('data-dec')!==k});
   })});
 
-  // D-day to the next race weekend (Sao Paulo, 6 Nov 2026)
+  // D-day to the next race weekend (Abu Dhabi, 4 Dec 2026)
   try{
-    var n=new Date(),t=new Date(2026,10,6),s=new Date(n.getFullYear(),n.getMonth(),n.getDate());
+    var n=new Date(),t=new Date(2026,11,4),s=new Date(n.getFullYear(),n.getMonth(),n.getDate());
     var d=Math.round((t-s)/864e5),el=$('#dday');
     if(el){
       if(d>0)el.innerHTML='D-'+d+'<small>일 남음</small>';
